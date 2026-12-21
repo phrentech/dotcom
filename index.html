@@ -113,6 +113,18 @@ h3 { font-size: clamp(28px, 3.2vw, 44px); }
 .faces img:first-child { margin-left: 0; }
 .faces span { margin-left: 12px; font-size: 14px; font-weight: 600; }
 
+/* recognition */
+.grant { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; gap: 32px; border-radius: 40px; background: var(--off); text-align: left; overflow: hidden; }
+.grant-copy { padding: 56px 0 56px 56px; }
+.grant-copy p { margin-top: 18px; font-size: 18px; color: var(--ink2); max-width: 480px; }
+.grant-copy a { display: inline-block; margin-top: 24px; font-weight: 600; text-underline-offset: 4px; }
+.grant img { width: min(400px, 100%); height: auto; margin: 44px 44px 44px auto; border-radius: 24px; box-shadow: 0 24px 60px rgba(15,27,61,0.14); }
+@media (max-width: 900px) {
+  .grant { grid-template-columns: 1fr; border-radius: 28px; gap: 0; }
+  .grant-copy { padding: 32px 24px 0; }
+  .grant img { margin: 28px auto 28px; width: calc(100% - 48px); max-width: 400px; }
+}
+
 /* paths */
 .paths { list-style: none; text-align: left; border-top: 1px solid var(--line); }
 .paths a { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr) auto; align-items: center; gap: 24px; padding: 34px 8px; border-bottom: 1px solid var(--line); text-decoration: none; transition: background 0.25s, padding 0.25s; }
@@ -264,6 +276,17 @@ h3 { font-size: clamp(28px, 3.2vw, 44px); }
         <span class="pill pill-grad pill-l">Try Phrenly VR now</span>
       </div>
     </a>
+  </div>
+</section>
+
+<section class="sec" id="recognition">
+  <div class="grant settle" style="width: 100%">
+    <div class="grant-copy">
+      <h3>We're an ElevenLabs Startup Grant recipient.</h3>
+      <p>ElevenLabs brings natural, human sounding voices to Phrenly and Phrenly VR. The grant gives us a year of its platform, so more people can talk things through out loud when they need to.</p>
+      <a href="https://elevenlabs.io/startup-grants" target="_blank" rel="noopener">About ElevenLabs Grants</a>
+    </div>
+    <img src="/elevenlabs-grant.webp" alt="ElevenLabs Startup Grant Recipient, awarded to PhrenTech" width="1080" height="1350" loading="lazy"/>
   </div>
 </section>
 
